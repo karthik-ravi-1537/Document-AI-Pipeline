@@ -1,0 +1,1 @@
+# receipt.py — Receipt schema
