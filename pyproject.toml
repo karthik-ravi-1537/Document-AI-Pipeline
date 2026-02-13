@@ -1,0 +1,48 @@
+[project]
+name = "document-ai-pipeline"
+version = "0.1.0"
+description = "RAG pipeline for document ingestion, querying, and structured extraction with confidence scoring"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+    "python-dotenv",
+    "pydantic",
+    "pydantic-settings",
+
+    # Document parsing
+    "pymupdf",
+    "python-pptx",
+    "paddleocr",
+    "paddlepaddle",
+
+    # Embeddings
+    "openai",
+    "tiktoken",
+
+    # Vector store
+    "chromadb",
+
+    # LLM
+    "anthropic",
+
+    # Visualization
+    "plotly",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+eval = [
+    "ragas",
+]
+ui = [
+    "streamlit",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"

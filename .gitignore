@@ -24,6 +24,9 @@ env/
 
 # Internal planning docs
 PLAN.md
+MODEL_GUIDE.md
+CLAUDE.md
+wip_docs/
 
 # Data outputs (generated)
 data/outputs/
